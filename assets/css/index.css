@@ -131,15 +131,14 @@
     grid-row: 3;
     min-width: 0;
     min-height: 0;
-    padding: 50px 100px 50px 140px;
+    padding: 30px 100px 50px 20px;
 }
 
 /* 画像とメモをまとめる親要素 */
 .memo-wrap2 {
     position: relative;
     z-index: 2;
-    width: 90%;
-    max-width: 300px;
+    max-width: 600px;
     min-width: 0;
     margin: 0 auto;
 }
