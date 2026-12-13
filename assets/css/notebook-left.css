@@ -158,7 +158,7 @@
 .update-list li {
   display: grid;
   grid-template-columns: 40px minmax(0, 1fr);
-  align-items: center;
+  align-items: flex-start;
   gap: 8px;
 
   padding: 5px 0;

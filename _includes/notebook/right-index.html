@@ -8,7 +8,7 @@
 <section class="tumblr-section">
     <div class="section-heading">
         <span class="heading-mark">✧</span>
-        <h2>little thoughts</h2>
+        <h2>Murmur...</h2>
         <span class="heading-rule"></span>
     </div>
 
@@ -40,21 +40,23 @@
 <!-- Left column -->
 <div class="left-feature-column">
 
-    <!-- memo -->
-    <div class="memo-wrap2">
-        <section class="memo">
-            <div class="memo-content">
-                <h2>I'm working on...</h2>
-                <ul>
-                    <li>・ちまちまサイトづくり</li>
-                    <li>・「Timberborn」プレイ中</li>
-                </ul>
-            </div>
-        </section>
-        <div class="pc-only">
-            <img class="memo-decoration" src="{{ '/assets/images/memo.png' | relative_url }}" alt="">
+<!-- memo -->
+<div class="memo-wrap2">
+    <section class="memo">
+        <div class="memo-content">
+            <h2>MEMO</h2>
+            <ul>
+                {% for item in site.data.working %}
+                <li>・{{ item.text }}</li>
+                {% endfor %}
+            </ul>
         </div>
+    </section>
+
+    <div class="pc-only">
+        <img class="memo-decoration" src="{{ '/assets/images/sozai/memo.png' | relative_url }}" alt="">
     </div>
+</div>
 
     <!-- INDEX TABS -->
     {% include notebook/tabs.html active="index" %}
