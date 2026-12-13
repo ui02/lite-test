@@ -48,7 +48,7 @@
     flex: 0 0 70px;
     margin-top: 0;
     color: var(--date-accent);
-    font: 600 14px var(--font-body);
+    font: 600 13px var(--font-body);
     letter-spacing: .08em;
     text-decoration: none;
     white-space: nowrap;
@@ -111,6 +111,7 @@
     object-fit: cover;
     border-radius: 10px;
     transition: transform .25s ease;
+    image-rendering: auto;
 }
 
 .tumblr-post-image:hover img {

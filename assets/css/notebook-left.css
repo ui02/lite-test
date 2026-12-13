@@ -169,7 +169,7 @@
 
 .update-list time {
   color: var(--theme-blue);
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
   letter-spacing: .08em;
 }
