@@ -178,6 +178,8 @@
     font-size: 20px;
     font-weight: 700;
     letter-spacing: .08em;
+    text-decoration: underline;
+    text-decoration-style: wavy;
 }
 
 /* メモのリスト */

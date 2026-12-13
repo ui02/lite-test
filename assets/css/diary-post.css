@@ -138,7 +138,7 @@ body.diary-post-page .diary-post-title {
   line-height: 1.5;
 
   color: var(--theme-blue);
-  background: linear-gradient(transparent 60%, rgba(255, 165, 0, 0.7) 50%);
+  background: linear-gradient(transparent 60%, rgba(255, 165, 0, 0.7) 60%);
 }
 
 
@@ -315,39 +315,8 @@ body.diary-post-page .diary-post-content .image-gallery .image-gallery-caption {
 
 
 /* =========================================================
-   6. PREVIOUS & NEXT & BACK TO TOP
+   6. BACK TO TOP
    ========================================================= */
-
-body.diary-post-page .diary-post-navigation {
-  display: flex;
-  justify-content: center;
-  gap: 12px;
-  margin: 28px 0 10px;
-  padding: 0;
-}
-
-body.diary-post-page .diary-post-navigation a {
-  flex: 0 1 220px;
-  min-width: 0;
-  padding: 8px 13px;
-
-  color: var(--muted);
-  background: var(--white);
-  border: 1px solid var(--theme-line);
-  border-radius: 20px;
-
-  font-size: 13px;
-  text-align: center;
-  text-decoration: none;
-
-  transition: background .2s ease, color .2s ease;
-}
-
-body.diary-post-page .diary-post-navigation a:hover {
-  color: var(--main);
-  background: var(--pale);
-  border-color: var(--light);
-}
 
 .back-to-top {
   display: block;
@@ -360,6 +329,7 @@ body.diary-post-page .diary-post-navigation a:hover {
   border: 1px solid var(--theme-line);
   border-radius: 20px;
   padding: 8px 13px;
+  font-weight: 600;
 }
 
 /* =========================================================
@@ -374,7 +344,7 @@ body.diary-post-page .diary-post-footer {
   box-sizing: border-box;
 
   border-top: 1px solid var(--theme-line);
-  color: var(--muted);
+  color: var(--theme-blue);
   background: transparent;
 
   font-size: 13px;
@@ -400,7 +370,7 @@ body.diary-post-page .diary-post-footer-top span:last-child {
 body.diary-post-page .diary-post-footer-bottom {
   margin-top: 5px;
   text-align: right;
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: .04em;
 }
 
@@ -433,7 +403,7 @@ body.diary-post-page .diary-post-page {
   min-height: 0;
   overflow-y: auto;
   overflow-x: hidden;
-  padding: 10px 10px 50px 10px;
+  padding: 10px;
   box-sizing: border-box;
   scrollbar-width: thin;
   scrollbar-color: var(--muted) transparent;
