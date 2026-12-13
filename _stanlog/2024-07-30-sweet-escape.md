@@ -2,7 +2,7 @@
 layout: diary-post
 title: "Mr. Freak’s Lab : Sweet Escape"
 date: 2024-07-30
-lastmod: 2026-11-28
+lastmod: 
 published: true
 excerpt: ""
 categories:
