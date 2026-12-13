@@ -56,7 +56,13 @@ def get_image(post_url):
 
         print(f"Image URL: {parser.image}")
 
-        return parser.image
+        if parser.image:
+    return parser.image.replace(
+        "s1280x1920",
+        "s250x400"
+    )
+
+return None
 
     except Exception as error:
         print(f"Image fetch failed: {post_url} ({error})")
