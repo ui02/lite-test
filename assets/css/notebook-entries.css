@@ -74,12 +74,13 @@
 
 .diary-entry-date .updated-date {
   font-weight: 400;
+  color: var(--ink);
 }
 
 /* 記事タイトル */
 .diary-entry-title {
   color: var(--ink);
-  font: 15px/1.6 var(--font-body);
+  font: 18px / 1.6 var(--font-body);
   overflow-wrap: anywhere;
 }
 

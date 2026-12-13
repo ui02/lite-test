@@ -1,6 +1,6 @@
 ---
 layout: diary-post
-title: "関ケ原合戦 忘年会＆関ケ原ファイナル 2018"
+title: "関ケ原 忘年会＆ファイナル 2018"
 date: 2018-12-08
 lastmod: 2026-11-19 
 published: true

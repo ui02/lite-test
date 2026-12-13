@@ -46,10 +46,10 @@
 }
 
 .tumblr-post-date {
-    flex: 0 0 85px;
+    flex: 0 0 70px;
     margin-top: 0;
     color: var(--date-accent);
-    font: 700 11px var(--font-body);
+    font: 600 14px var(--font-body);
     letter-spacing: .08em;
     text-decoration: none;
     white-space: nowrap;
@@ -73,7 +73,7 @@
     white-space: nowrap;
     text-overflow: ellipsis;
     color: var(--theme-blue);
-    font: 13px/1.6 var(--font-body);
+    font: 14px/1.6 var(--font-body);
     overflow-wrap: normal;
 }
 
