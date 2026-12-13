@@ -21,6 +21,7 @@ body.diary-post-page .diary-post-page {
   background: linear-gradient(transparent 55%,
       var(--light) 55%);
   padding: 0 4px;
+  margin-top: 2.5em;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }
@@ -189,7 +190,7 @@ body.diary-post-page .diary-post-content {
 }
 
 body.diary-post-page .diary-post-content p {
-  margin: 0 0 1.8em;
+  margin: 0 0 1.5em;
 }
 
 body.diary-post-page .diary-post-content a {
@@ -217,10 +218,10 @@ body.diary-post-page .diary-post-content .image-gallery {
 
 /* Single image gallery */
 body.diary-post-page .diary-post-content .image-gallery:not(.half):not(.third):not(.masonry) {
-  padding: 10px;
+  padding: 7px;
   background: var(--white);
   border: 1px solid var(--theme-line);
-  box-shadow: 2px 3px 8px var(--shadow);
+  box-shadow: 2px 3px 1px var(--shadow);
 }
 
 /* Grid galleries */
@@ -232,7 +233,7 @@ body.diary-post-page .diary-post-content .image-gallery.masonry {
   background: transparent;
   border: none;
   box-shadow: none;
-  gap: 8px;
+  gap: 5px;
 }
 
 body.diary-post-page .diary-post-content .image-gallery.half {
@@ -261,11 +262,11 @@ body.diary-post-page .diary-post-content .image-gallery.half a,
 body.diary-post-page .diary-post-content .image-gallery.third a,
 body.diary-post-page .diary-post-content .image-gallery.masonry a {
   box-sizing: border-box;
-  padding: 10px;
+  padding: 6px;
   background: var(--white);
   border: 1px solid var(--theme-line);
   border-radius: 3px;
-  box-shadow: 2px 3px 8px var(--shadow);
+  box-shadow: 2px 3px 1px var(--shadow);
 }
 
 /* Gallery images */
