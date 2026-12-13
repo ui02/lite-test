@@ -88,6 +88,7 @@
 a.diary-entry:hover .diary-entry-date,
 a.diary-entry:hover .diary-entry-title {
   background: linear-gradient(transparent 50%, rgba(255, 165, 0, 0.7) 50%);
+  text-decoration: none;
 }
 
 /* =========================================================
