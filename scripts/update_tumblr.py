@@ -18,15 +18,19 @@ class ImageParser(HTMLParser):
     def __init__(self):
         super().__init__()
         self.image = None
+        self.srcset = []
 
     def handle_starttag(self, tag, attrs):
-        if tag != "meta":
-            return
-
         attrs = dict(attrs)
 
-        if attrs.get("property") == "og:image":
+        if tag == "meta" and attrs.get("property") == "og:image":
             self.image = attrs.get("content")
+
+        if tag == "img" and attrs.get("srcset"):
+            self.srcset.append(attrs["srcset"])
+
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
 
 
 def fetch(url):
@@ -49,20 +53,27 @@ def get_image(post_url):
         page = fetch(post_url).decode("utf-8", errors="replace")
 
         print(f"Checking image: {post_url}")
-        print(f"og:image found: {'og:image' in page}")
 
         parser = ImageParser()
         parser.feed(page)
 
-        print(f"Image URL: {parser.image}")
-
         if parser.image:
-            return parser.image.replace(
-                "s1280x1920",
-                "s250x400"
-            )
+            # og:imageと同じ画像のsrcsetを探す
+            image_prefix = parser.image.split("/s")[0]
 
-        return None
+            for srcset in parser.srcset:
+                if image_prefix not in srcset:
+                    continue
+
+                for item in srcset.split(","):
+                    parts = item.strip().split()
+
+                    if len(parts) == 2 and parts[1] == "250w":
+                        print(f"Selected image: {parts[0]}")
+                        return parts[0]
+
+        print("250w image not found.")
+        return parser.image
 
     except Exception as error:
         print(f"Image fetch failed: {post_url} ({error})")
