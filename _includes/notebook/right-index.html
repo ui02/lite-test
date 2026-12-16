@@ -1,7 +1,9 @@
 {% assign tumblr = site.data.tumblr %}
 
-<div class="right-topline">
-    <time class="date-label" id="today-date"></time>
+<div class="pc-only">
+    <div class="right-topline">
+        <time class="date-label" id="today-date"></time>
+    </div>
 </div>
 
 <!-- Tumblr -->
@@ -40,23 +42,23 @@
 <!-- Left column -->
 <div class="left-feature-column">
 
-<!-- memo -->
-<div class="memo-wrap2">
-    <section class="memo">
-        <div class="memo-content">
-            <h2>MEMO</h2>
-            <ul>
-                {% for item in site.data.memo %}
-                <li>・{{ item.text }}</li>
-                {% endfor %}
-            </ul>
-        </div>
-    </section>
+    <!-- memo -->
+    <div class="memo-wrap2">
+        <section class="memo">
+            <div class="memo-content">
+                <h2>MEMO</h2>
+                <ul>
+                    {% for item in site.data.memo %}
+                    <li>・{{ item.text }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </section>
 
-    <div class="pc-only">
-        <!-- <img class="memo-decoration" src="{{ '/assets/images/sozai/memo.png' | relative_url }}" alt=""> -->
+        <div class="pc-only">
+            <!-- <img class="memo-decoration" src="{{ '/assets/images/sozai/memo.png' | relative_url }}" alt=""> -->
+        </div>
     </div>
-</div>
 
     <!-- INDEX TABS -->
     {% include notebook/tabs.html active="index" %}

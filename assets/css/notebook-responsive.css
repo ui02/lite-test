@@ -195,8 +195,7 @@
     position: absolute;
     top: 5%;
     left: 11%;
-
-    margin: 0;
+    margin: 20px;
     color: #0754c8;
     font-family: var(--font-logo);
     font-size: clamp(36px, 10vw, 58px);
