@@ -115,11 +115,6 @@
     display: none;
   }
 
-  .profile-area {
-    height: 210px;
-    flex: 0 0 210px;
-  }
-
   .updates {
     flex-basis: auto;
     min-height: 165px;
@@ -136,6 +131,18 @@
 
   .left-footer {
     grid-row: auto;
+  }
+
+  .tumblr-section {
+    grid-column: 1;
+    grid-row: 2;
+    margin-top: 10px;
+  }
+
+  /* ※不要かも */
+  .tumblr-bottom-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
   }
 
 
