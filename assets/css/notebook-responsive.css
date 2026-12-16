@@ -1,8 +1,10 @@
+
 /* =========================================================
    16. 画面が低い場合（PC）
    ========================================================= */
 
 @media (max-height: 650px) and (min-width: 761px) {
+
   body.notebook-page {
     padding-top: 12px;
     padding-bottom: 12px;
@@ -36,6 +38,7 @@
   .update-list li {
     padding: 4px 0;
   }
+
 }
 
 
@@ -44,32 +47,68 @@
    ========================================================= */
 
 @media (max-width: 760px) {
+
+  /* ---------------------------------
+     ページ全体・背景
+  --------------------------------- */
+
   body.notebook-page {
     display: block;
-    padding: 18px 14px 28px;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+
+    background-color: #eeeeec;
+    background-image: url("../images/sozai/paper-texture.png");
+    background-repeat: repeat-y;
+    background-position: center top;
+    background-size: auto;
   }
+
+
+  /* ---------------------------------
+     ノート本体
+  --------------------------------- */
 
   .notebook-wrap {
     width: 100%;
     height: auto;
-    min-height: 0;
+    min-height: 100vh;
+    margin: 0;
+    zoom: 1;
   }
 
   .notebook {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto;
+
+    width: 100%;
+    height: auto;
+    min-height: 0;
+
+    background: none;
     overflow: visible;
   }
 
   .page {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    min-height: 0;
     padding: 22px 20px;
   }
 
-  /* 左ページ */
+
+  /* ---------------------------------
+     左ページ
+  --------------------------------- */
+
   .page-left {
     display: flex;
     flex-direction: column;
     gap: 12px;
+
     border-right: 0;
     border-bottom: 1px solid var(--theme-line);
   }
@@ -82,7 +121,6 @@
     height: 210px;
     flex: 0 0 210px;
   }
-
 
   .updates {
     flex-basis: auto;
@@ -101,13 +139,18 @@
     grid-row: auto;
   }
 
-  /* 右ページ */
+
+  /* ---------------------------------
+     右ページ
+  --------------------------------- */
+
   .page-right {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: auto auto auto minmax(210px, auto) auto;
+    grid-template-rows: auto;
+
     gap: 18px;
-    min-height: 620px;
+    min-height: 0;
     padding: 22px 20px 55px;
   }
 
@@ -122,22 +165,73 @@
     left: 20px;
   }
 
-  /* スマホではINDEXタブを横並びにする */
+
+  /* ---------------------------------
+     スマホ用固定ヘッダー
+  --------------------------------- */
+
+  .mobile-header {
+    display: block;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    width: 100%;
+    background-color: #eeeeec;
+  }
+
+  .mobile-header-art {
+    position: relative;
+    width: 100%;
+  }
+
+  .mobile-header-art img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .mobile-site-title {
+    position: absolute;
+    top: 5%;
+    left: 11%;
+
+    margin: 0;
+    color: #0754c8;
+    font-family: var(--font-title);
+    font-size: clamp(36px, 10vw, 58px);
+    line-height: 1;
+    font-weight: normal;
+  }
+
+
+  /* ---------------------------------
+     ナビゲーションタブ
+  --------------------------------- */
+
   .index-tabs {
     position: static;
     display: flex;
     flex-direction: row;
+    justify-content: center;
+
     gap: 6px;
     width: 100%;
     margin-top: 12px;
   }
 
   .index-tab {
+    display: flex;
     flex: 1;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
     width: auto;
     height: 42px;
+    margin: 0;
     padding: 4px;
-    flex-direction: row;
+
     writing-mode: horizontal-tb;
     border: 1px solid var(--tab-line);
     border-radius: 5px;
@@ -148,11 +242,44 @@
     transform: translateY(-2px);
   }
 
+  /* ヘッダー内のタブ */
+  .mobile-header .index-tabs {
+    gap: 8px;
+    margin-top: 0;
+    padding: 10px 12px 14px;
+  }
+
+  .mobile-header .index-tab {
+    height: auto;
+    min-width: 0;
+    padding: 10px 4px;
+    text-align: center;
+  }
+
+
+  /* ---------------------------------
+     スマイリー
+  --------------------------------- */
+
+  .mobile-smiley {
+    display: flex;
+    justify-content: flex-end;
+
+    width: 100%;
+    margin: 12px 0 20px;
+  }
+
+  .mobile-smiley img {
+    display: block;
+    width: clamp(130px, 42vw, 190px);
+    height: auto;
+  }
+
 }
 
 
 /* =========================================================
-   19. アニメーションを減らす設定
+   18. アニメーションを減らす設定
    ========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
@@ -163,4 +290,5 @@
     scroll-behavior: auto !important;
     transition-duration: .01ms !important;
   }
+
 }

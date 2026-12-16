@@ -16,21 +16,29 @@
 
   <main class="notebook-wrap">
 
+    {% assign active_tab = '' %}
+    {% if page.url == '/' %}
+    {% assign active_tab = 'index' %}
+    {% elsif page.url contains '/diary/' %}
+    ...
+    {% endif %}
 
-{% assign active_tab = '' %}
+    <!-- PC用ナビゲーション -->
+    <div class="pc-only">
+      {% include notebook/tabs.html active=active_tab %}
+    </div>
 
-{% if page.url == '/' %}
-  {% assign active_tab = 'index' %}
-{% elsif page.url contains '/diary/' %}
-  {% assign active_tab = 'diary' %}
-{% elsif page.url contains '/stanlog/' %}
-  {% assign active_tab = 'stanlog' %}
-{% elsif page.url contains '/travelog/' %}
-  {% assign active_tab = 'travelog' %}
-{% endif %}
+    <!-- スマホ用固定ヘッダー -->
+    <header class="mobile-header">
 
-{% include notebook/tabs.html active=active_tab %}
+      <div class="mobile-header-art">
+        <img src="{{ '/assets/images/sozai/header-paper.png' | relative_url }}" alt="">
+        <h1 class="mobile-site-title">iolite.</h1>
+      </div>
 
+      {% include notebook/tabs.html active=active_tab %}
+
+    </header>
 
     <div class="notebook" aria-label="My little notebook">
 
@@ -62,6 +70,11 @@
 
       </section>
 
+    </div>
+
+    <!-- スマホ用スマイリー -->
+    <div class="mobile-smiley">
+      <img src="{{ '/assets/images/sozai/smiley.png' | relative_url }}" alt="">
     </div>
 
     <!-- ライトボックス -->
