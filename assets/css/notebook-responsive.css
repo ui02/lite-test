@@ -64,6 +64,9 @@
     background-size: auto;
   }
 
+  body.sub-page .notebook {
+    background-image: url("../images/sozai/paper-texture.png");
+  }
 
   /* ---------------------------------
      ノート本体
