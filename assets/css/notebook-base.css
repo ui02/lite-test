@@ -82,17 +82,6 @@ body.sub-page .notebook {
   background-image: url("../images/sozai/journal02.png");
 }
 
-/* スマホ用背景画像 */
-@media (max-width: 768px) {
-  .notebook,
-  body.sub-page .notebook {
-    background-image: url("../images/sozai/journal-mobile.png");
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
-  }
-}
-
 .page {
   position: relative;
   z-index: 1;
