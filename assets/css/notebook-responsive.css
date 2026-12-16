@@ -1,4 +1,3 @@
-
 /* =========================================================
    16. 画面が低い場合（PC）
    ========================================================= */
@@ -21,11 +20,11 @@
   }
 
   .page-left {
-    gap: 10px;
+    gap: 3px;
   }
 
   .page-right {
-    gap: 11px;
+    gap: 5px;
     padding-top: 19px;
     padding-bottom: 55px;
   }
@@ -96,7 +95,7 @@
     min-width: 0;
     height: auto;
     min-height: 0;
-    padding: 22px 20px;
+    padding: 5px 20px;
   }
 
 
@@ -107,10 +106,9 @@
   .page-left {
     display: flex;
     flex-direction: column;
-    gap: 12px;
-
+    gap: 3px;
     border-right: 0;
-    border-bottom: 1px solid var(--theme-line);
+    border-bottom: 0px solid var(--theme-line);
   }
 
   .page-left::after {
@@ -125,6 +123,7 @@
   .updates {
     flex-basis: auto;
     min-height: 165px;
+    margin-top: 20px;
   }
 
   .left-bottom {
@@ -148,10 +147,9 @@
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto;
-
-    gap: 18px;
+    gap: 5px;
     min-height: 0;
-    padding: 22px 20px 55px;
+    padding: 5px 20px 5px;
   }
 
   .right-topline {
@@ -165,6 +163,11 @@
     left: 20px;
   }
 
+  /* MEMO */
+  .left-feature-column {
+    gap: 5px;
+    padding: 10px 20px;
+  }
 
   /* ---------------------------------
      スマホ用固定ヘッダー
