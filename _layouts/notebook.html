@@ -14,6 +14,14 @@
 <body
   class="notebook-page{% if page.url == '/' %} index-page{% else %} sub-page{% endif %}{% if page.layout == 'diary-post' %} diary-post-page{% endif %}{% if page.body_class %} {{ page.body_class }}{% endif %}">
 
+  <script>
+    const params = new URLSearchParams(window.location.search);
+
+    if (params.get("view") === "full") {
+      document.body.classList.add("full-article");
+    }
+  </script>
+
   <main class="notebook-wrap">
 
     {% assign active_tab = '' %}
