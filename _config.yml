@@ -5,7 +5,7 @@
 title: IOLITE (TEST)
 description: My personal website
 url: "https://ui02.github.io"
-baseurl: "/sample01"
+baseurl: "/lite-test"
 markdown: kramdown
 timezone: Asia/Tokyo
 permalink: /:categories/:year/:month/:day/:title/
