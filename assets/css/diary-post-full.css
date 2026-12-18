@@ -28,6 +28,15 @@ body.full-article .notebook {
   background: none;
 }
 
+/* 左ページのメニュー・右ページのタブを非表示 */
+body.full-article .page-left,
+body.full-article .index-tabs,
+body.full-article .pc-only,
+body.full-article .mobile-header,
+body.full-article .mobile-smiley {
+  display: none !important;
+}
+
 /* 記事ページを画面いっぱいに */
 body.full-article .page-right {
   display: block;
