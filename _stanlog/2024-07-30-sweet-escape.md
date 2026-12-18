@@ -1,5 +1,5 @@
 ---
-layout: diary-post
+layout: single-post
 title: "Mr. Freak’s Lab : Sweet Escape"
 date: 2024-07-30
 lastmod: 
