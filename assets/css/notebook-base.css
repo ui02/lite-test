@@ -171,7 +171,7 @@ body.sub-page .notebook {
   min-width: 0;
   flex: 0 0 auto;
   padding-top: 10px;
-  text-align: right;
+  justify-content: flex-end;
 }
 
 .date-label {
