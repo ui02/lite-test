@@ -170,8 +170,12 @@ body.sub-page .notebook {
   grid-row: 1;
   min-width: 0;
   flex: 0 0 auto;
-  padding-left: 330px;
   padding-top: 10px;
+  text-align: right;
+}
+
+.date-label {
+  white-space: nowrap;
 }
 
 /* セクション見出し */
